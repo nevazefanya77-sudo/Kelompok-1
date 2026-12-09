@@ -1078,7 +1078,7 @@ const DELIVERY_FEE = 10000;
 </body>
 </html>
 
-/*Kelompok 1 Ovena Toko Roti:
+// Kelompok 1 Ovena Toko Roti:
 1. Nur Ramanda Purnama_2606866110
 2. ⁠Siti Jihan Naila Wiguna_2606891825
 3. Khalika gendis.f_2606890601
@@ -1136,4 +1136,4 @@ Cara menjalankan website
 2. Buka file `index.html` langsung di browser (Chrome, Edge, atau Firefox). Tidak perlu server atau instalasi.
 3. Link demo (kalau di-deploy): isi dengan link GitHub Pages kelompok.
 
-Kode voucher yang bisa dicoba: `OVENA10`, `HEMAT20` (minimal belanja Rp100.000), dan `GRATISONGKIR` (minimal belanja Rp50.000). */
+Kode voucher yang bisa dicoba: `OVENA10`, `HEMAT20` (minimal belanja Rp100.000), dan `GRATISONGKIR` (minimal belanja Rp50.000). //
